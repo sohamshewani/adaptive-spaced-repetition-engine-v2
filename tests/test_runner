@@ -1,0 +1,7 @@
+#!/bin/bash
+
+# Path to the executable
+EXECUTABLE=./build/adaptive-spaced-repetition-engine
+
+# Test suite
+${EXECUTABLE} --test-suite=all
